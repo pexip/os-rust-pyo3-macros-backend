@@ -1,55 +1,55 @@
 Source: rust-pyo3-macros-backend
 Section: rust
-Priority: optional
 Build-Depends: debhelper-compat (= 13),
  dh-sequence-cargo
 Build-Depends-Arch: cargo:native <!nocheck>,
- rustc:native (>= 1.74) <!nocheck>,
+ rustc:native (>= 1.83) <!nocheck>,
  libstd-rust-dev <!nocheck>,
- librust-heck+default-dev (<< 0.6-~~) <!nocheck>,
- librust-heck+default-dev (>= 0.4-~~) <!nocheck>,
- librust-proc-macro2-1-dev (>= 1.0.60-~~) <!nocheck>,
- librust-pyo3-build-config-0.27+default-dev (<< 0.27.3-~~) <!nocheck>,
- librust-pyo3-build-config-0.27+default-dev (>= 0.27.2-~~) <!nocheck>,
- librust-pyo3-build-config-0.27+resolve-config-dev (<< 0.27.3-~~) <!nocheck>,
- librust-pyo3-build-config-0.27+resolve-config-dev (>= 0.27.2-~~) <!nocheck>,
- librust-quote-1-dev <!nocheck>,
- librust-syn-2+clone-impls-dev (>= 2.0.59-~~) <!nocheck>,
- librust-syn-2+derive-dev (>= 2.0.59-~~) <!nocheck>,
- librust-syn-2+extra-traits-dev (>= 2.0.59-~~) <!nocheck>,
- librust-syn-2+full-dev (>= 2.0.59-~~) <!nocheck>,
- librust-syn-2+parsing-dev (>= 2.0.59-~~) <!nocheck>,
- librust-syn-2+printing-dev (>= 2.0.59-~~) <!nocheck>,
- librust-syn-2+visit-mut-dev (>= 2.0.59-~~) <!nocheck>
+ librust-heck+default-dev (<< 0.6) <!nocheck>,
+ librust-heck+default-dev (>= 0.4) <!nocheck>,
+ librust-proc-macro2-1-dev (>= 1.0.60) <!nocheck>,
+ librust-pyo3-build-config-0.28+default-dev (<< 0.28.3) <!nocheck>,
+ librust-pyo3-build-config-0.28+default-dev (>= 0.28.2) <!nocheck>,
+ librust-pyo3-build-config-0.28+resolve-config-dev (<< 0.28.3) <!nocheck>,
+ librust-pyo3-build-config-0.28+resolve-config-dev (>= 0.28.2) <!nocheck>,
+ librust-quote-1-dev (>= 1.0.37) <!nocheck>,
+ librust-syn-2+clone-impls-dev (>= 2.0.59) <!nocheck>,
+ librust-syn-2+derive-dev (>= 2.0.59) <!nocheck>,
+ librust-syn-2+extra-traits-dev (>= 2.0.59) <!nocheck>,
+ librust-syn-2+full-dev (>= 2.0.59) <!nocheck>,
+ librust-syn-2+parsing-dev (>= 2.0.59) <!nocheck>,
+ librust-syn-2+printing-dev (>= 2.0.59) <!nocheck>,
+ librust-syn-2+visit-mut-dev (>= 2.0.59) <!nocheck>
 Maintainer: Debian Rust Maintainers <pkg-rust-maintainers@alioth-lists.debian.net>
 Uploaders:
  Jelmer Vernooĳ <jelmer@debian.org>
-Standards-Version: 4.7.2
+Standards-Version: 4.7.3
 Vcs-Git: https://salsa.debian.org/rust-team/debcargo-conf.git [src/pyo3-macros-backend]
 Vcs-Browser: https://salsa.debian.org/rust-team/debcargo-conf/tree/master/src/pyo3-macros-backend
 Homepage: https://github.com/pyo3/pyo3
 X-Cargo-Crate: pyo3-macros-backend
+X-Cargo-Crate-Version: 0.28.2
 
 Package: librust-pyo3-macros-backend-dev
 Architecture: any
 Multi-Arch: same
 Depends:
  ${misc:Depends},
- librust-heck+default-dev (<< 0.6-~~),
- librust-heck+default-dev (>= 0.4-~~),
- librust-proc-macro2-1-dev (>= 1.0.60-~~),
- librust-pyo3-build-config-0.27+default-dev (<< 0.27.3-~~),
- librust-pyo3-build-config-0.27+default-dev (>= 0.27.2-~~),
- librust-pyo3-build-config-0.27+resolve-config-dev (<< 0.27.3-~~),
- librust-pyo3-build-config-0.27+resolve-config-dev (>= 0.27.2-~~),
- librust-quote-1-dev,
- librust-syn-2+clone-impls-dev (>= 2.0.59-~~),
- librust-syn-2+derive-dev (>= 2.0.59-~~),
- librust-syn-2+extra-traits-dev (>= 2.0.59-~~),
- librust-syn-2+full-dev (>= 2.0.59-~~),
- librust-syn-2+parsing-dev (>= 2.0.59-~~),
- librust-syn-2+printing-dev (>= 2.0.59-~~),
- librust-syn-2+visit-mut-dev (>= 2.0.59-~~)
+ librust-heck+default-dev (<< 0.6),
+ librust-heck+default-dev (>= 0.4),
+ librust-proc-macro2-1-dev (>= 1.0.60),
+ librust-pyo3-build-config-0.28+default-dev (<< 0.28.3),
+ librust-pyo3-build-config-0.28+default-dev (>= 0.28.2),
+ librust-pyo3-build-config-0.28+resolve-config-dev (<< 0.28.3),
+ librust-pyo3-build-config-0.28+resolve-config-dev (>= 0.28.2),
+ librust-quote-1-dev (>= 1.0.37),
+ librust-syn-2+clone-impls-dev (>= 2.0.59),
+ librust-syn-2+derive-dev (>= 2.0.59),
+ librust-syn-2+extra-traits-dev (>= 2.0.59),
+ librust-syn-2+full-dev (>= 2.0.59),
+ librust-syn-2+parsing-dev (>= 2.0.59),
+ librust-syn-2+printing-dev (>= 2.0.59),
+ librust-syn-2+visit-mut-dev (>= 2.0.59)
 Provides:
  librust-pyo3-macros-backend+default-dev (= ${binary:Version}),
  librust-pyo3-macros-backend+experimental-async-dev (= ${binary:Version}),
@@ -58,13 +58,13 @@ Provides:
  librust-pyo3-macros-backend-0+default-dev (= ${binary:Version}),
  librust-pyo3-macros-backend-0+experimental-async-dev (= ${binary:Version}),
  librust-pyo3-macros-backend-0+experimental-inspect-dev (= ${binary:Version}),
- librust-pyo3-macros-backend-0.27-dev (= ${binary:Version}),
- librust-pyo3-macros-backend-0.27+default-dev (= ${binary:Version}),
- librust-pyo3-macros-backend-0.27+experimental-async-dev (= ${binary:Version}),
- librust-pyo3-macros-backend-0.27+experimental-inspect-dev (= ${binary:Version}),
- librust-pyo3-macros-backend-0.27.2-dev (= ${binary:Version}),
- librust-pyo3-macros-backend-0.27.2+default-dev (= ${binary:Version}),
- librust-pyo3-macros-backend-0.27.2+experimental-async-dev (= ${binary:Version}),
- librust-pyo3-macros-backend-0.27.2+experimental-inspect-dev (= ${binary:Version})
+ librust-pyo3-macros-backend-0.28-dev (= ${binary:Version}),
+ librust-pyo3-macros-backend-0.28+default-dev (= ${binary:Version}),
+ librust-pyo3-macros-backend-0.28+experimental-async-dev (= ${binary:Version}),
+ librust-pyo3-macros-backend-0.28+experimental-inspect-dev (= ${binary:Version}),
+ librust-pyo3-macros-backend-0.28.2-dev (= ${binary:Version}),
+ librust-pyo3-macros-backend-0.28.2+default-dev (= ${binary:Version}),
+ librust-pyo3-macros-backend-0.28.2+experimental-async-dev (= ${binary:Version}),
+ librust-pyo3-macros-backend-0.28.2+experimental-inspect-dev (= ${binary:Version})
 Description: Code generation for PyO3 package - Rust source code
  Source code for Debianized Rust crate "pyo3-macros-backend"
